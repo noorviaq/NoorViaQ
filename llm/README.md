@@ -18,16 +18,20 @@ GitHub Release.
 ## Branded line-up
 
 Models are shown under our own names (like Claude's Sonnet or Gmail versions),
-not the raw upstream names:
+not the raw upstream names. They are **streamed directly from Hugging Face** —
+we do **not** host the heavy GGUF files on our own GitHub Releases:
 
-| Branded name   | id            | Base model                     | Size tier |
-|----------------|---------------|--------------------------------|-----------|
-| **Noor Mini**  | `noor-mini`   | Qwen2.5-0.5B-Instruct (Q4_K_M) | fastest   |
-| **Noor Sonnet**| `noor-sonnet` | Qwen2.5-1.5B-Instruct (Q4_K_M) | smarter   |
+| Branded name    | id            | Base model (Q4_K_M, text)    | Size    |
+|-----------------|---------------|------------------------------|---------|
+| **Noor Mini**   | `noor-mini`   | Qwen3.5 0.8B                 | ~508 MB |
+| **Noor Plus**   | `noor-plus`   | Gemma 3 1B (it)              | ~769 MB |
+| **Noor Sonnet** | `noor-sonnet` | Qwen3.5 2B                   | ~1.2 GB |
 
-> The chosen tier is small (0.5–1.5B) so it runs comfortably on mid-range phones
-> and downloads quickly. Answers are weaker than a cloud model — the system
-> prompt (set in `LlmChatService`) keeps it focused on Islamic Q&A in Bengali.
+> Small tier (≤2B) so it runs on mid-range phones and downloads quickly. Qwen
+> and Gemma are strong multilingual models (good Bengali). The system prompt
+> (set in `LlmChatService`) keeps them focused on Islamic Q&A in Bengali.
+> Only **text** models are used — vision/mmproj variants are intentionally
+> skipped since the app's llama.cpp build is text-only.
 
 ## manifest.json fields
 
@@ -52,12 +56,28 @@ not the raw upstream names:
 - To **add a model**, append another object; to **retire** one, remove it.
 - Keep `id` stable — changing it forces users to re-download.
 
-## Publishing the model files
+## Where models are hosted
 
-1. Download the GGUF from the upstream repo (e.g. Qwen2.5-*-Instruct GGUF,
-   `Q4_K_M` quant) — a GGUF built for llama.cpp.
-2. Create/append a GitHub Release tagged `llm-v1` and upload the `.gguf` as a
-   release asset.
-3. Put the asset's download URL in `url`. (Optional) fill `sizeBytes` with the
-   exact byte size and `sha256` with its hash.
-4. Commit the updated `manifest.json`. Done — no APK rebuild needed.
+The `url` field points **straight at a public Hugging Face GGUF** via its
+resolve endpoint:
+
+```
+https://huggingface.co/<hf_repo>/resolve/main/<hf_filename>
+```
+
+OkHttp follows HF's redirect to the CDN, so no token and no GitHub Release
+upload are needed — this keeps our repo light and avoids GitHub's large-file
+limits. `sizeBytes` + `sha256` come straight from the model card for an exact
+progress bar and an integrity check after download.
+
+### Changing / adding a model
+
+1. Pick a **text** GGUF (Q4_K_M or Q4_0) that llama.cpp supports.
+2. Build its URL as above; read `sizeBytes` and `sha256` from the HF file page
+   (or a device-rules manifest such as PocketPal's).
+3. Add/replace an entry here under a branded `name`, keep `id` stable, commit.
+   Done — no APK rebuild needed.
+
+> Tip: PocketPal's public device-rules JSON lists many phone-tier-validated
+> candidates with ready `hf_repo` / `hf_filename` / `size_bytes` / `sha256`
+> fields — a convenient source when refreshing this line-up.
