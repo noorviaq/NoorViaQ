@@ -3,8 +3,13 @@
 # ==========================================
 # Block all source code and sensitive project files
 /app/
-/admin-panel/
-/community-shield/
+# llm/ is a native Gradle module (vendored llama.cpp) — keep its source private,
+# but allow the small model manifest + docs the app downloads from the public repo.
+/llm/*
+!/llm/manifest.json
+!/llm/README.md
+/full-websites/
+/noorviaq-shield/
 /LabTest/
 /design_references/
 /scratch/

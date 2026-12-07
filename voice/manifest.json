@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "model": "ggml-base-q5_1.bin",
+  "url": "https://github.com/muslimguidebd/MuslimGuideBD/releases/download/voice-v1/ggml-base-q5_1.bin",
+  "sizeBytes": 0,
+  "sha256": ""
+}
