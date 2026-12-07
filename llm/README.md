@@ -8,7 +8,7 @@ offline on the device CPU (arm64-v8a) via llama.cpp.
 The app reads this manifest from the public repo at:
 
 ```
-https://raw.githubusercontent.com/muslimguidebd/MuslimGuideBD/main/llm/manifest.json
+https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/llm/manifest.json
 ```
 
 So you can change the line-up, swap a model, or add new ones **without shipping a

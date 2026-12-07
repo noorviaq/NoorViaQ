@@ -10,7 +10,7 @@ repo's GitHub, after the user accepts a one-time dialog.
 The app reads a small manifest at a fixed URL (see `VoiceModelManager.MANIFEST_URL`):
 
 ```
-https://raw.githubusercontent.com/muslimguidebd/MuslimGuideBD/main/voice/manifest.json
+https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/voice/manifest.json
 ```
 
 `manifest.json` decides which model/version every installed app uses. Change it
@@ -35,7 +35,7 @@ and bump `version` to roll out a new or better model — **no new APK needed**.
    Download the file from the official whisper.cpp model host
    (Hugging Face: `ggerganov/whisper.cpp`).
 
-2. **Upload it as a GitHub release asset** in `muslimguidebd/MuslimGuideBD`,
+2. **Upload it as a GitHub release asset** in `noorviaq/NoorViaQ`,
    e.g. tag `voice-v1`, so it gets a stable `.../releases/download/voice-v1/<file>` URL.
 
 3. **Edit `voice/manifest.json`** in this repo so `model`, `url` and (ideally)

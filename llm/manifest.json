@@ -4,14 +4,14 @@
     {
       "id": "noor-mini",
       "name": "Noor Mini",
-      "url": "https://github.com/muslimguidebd/MuslimGuideBD/releases/download/llm-v1/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+      "url": "https://github.com/noorviaq/NoorViaQ/releases/download/llm-v1/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
       "sizeBytes": 0,
       "sha256": ""
     },
     {
       "id": "noor-sonnet",
       "name": "Noor Sonnet",
-      "url": "https://github.com/muslimguidebd/MuslimGuideBD/releases/download/llm-v1/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
+      "url": "https://github.com/noorviaq/NoorViaQ/releases/download/llm-v1/Qwen2.5-1.5B-Instruct-Q4_K_M.gguf",
       "sizeBytes": 0,
       "sha256": ""
     }
