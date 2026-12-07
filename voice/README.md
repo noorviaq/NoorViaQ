@@ -35,8 +35,10 @@ and bump `version` to roll out a new or better model — **no new APK needed**.
    Download the file from the official whisper.cpp model host
    (Hugging Face: `ggerganov/whisper.cpp`).
 
-2. **Upload it as a GitHub release asset** in `noorviaq/NoorViaQ`,
-   e.g. tag `voice-v1`, so it gets a stable `.../releases/download/voice-v1/<file>` URL.
+2. **Point `url` straight at the public whisper.cpp model on Hugging Face**
+   (e.g. `https://huggingface.co/ggerganov/whisper.cpp/resolve/main/<file>`) —
+   no GitHub Release upload needed, no large-file limits. (You may still host it
+   on a `noorviaq/NoorViaQ` release if you prefer; either URL works.)
 
 3. **Edit `voice/manifest.json`** in this repo so `model`, `url` and (ideally)
    `sizeBytes` + `sha256` match the asset you uploaded, then commit/push to `main`.
