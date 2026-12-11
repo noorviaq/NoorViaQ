@@ -13,6 +13,8 @@
 /LabTest/
 /design_references/
 /scratch/
+# Source of the Islamic Knowledge pack; only the built zip + manifest in /assets are published.
+/pack-src/
 /.agents/
 /.kotlin/
 /gradle/
