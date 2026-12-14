@@ -51,3 +51,7 @@ keyStore
 !/apk/**
 !/assets/
 !/assets/**
+
+# Body-part check code, public under AGPL-3.0 (NudeNet)
+!/content-check/
+!/content-check/**
