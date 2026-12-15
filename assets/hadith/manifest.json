@@ -1,0 +1,219 @@
+{
+ "version": "2026-12-15",
+ "source": "HadeethEnc.com — Encyclopedia of Translated Prophetic Hadiths",
+ "publisher": "HadeethEnc.com",
+ "downloaded": "2026-12-15",
+ "terms": "Republished unchanged under HadeethEnc.com terms: no modification, addition or deletion; the publisher and source (HadeethEnc.com) are named; the version is kept; notes on a translation go to the source; translations are updated to the source's latest version; no inappropriate advertisements are shown with the content.",
+ "note": "Each zip is the file published by HadeethEnc.com, byte for byte. Each language's database also holds the Arabic text (hadeeth_ar) of every hadith.",
+ "languages": [
+  {
+   "lang": "ar",
+   "hadeeths": 3582,
+   "categories": 493,
+   "file": "ar.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ar_20261215.zip",
+   "sizeBytes": 4289165,
+   "unzippedBytes": 21651456,
+   "sha256": "1d5a2b5e89c07903550883af37a29f720e291eb8ca1ab28121bb0e7437fb6c70",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ar/sqlite"
+  },
+  {
+   "lang": "bn",
+   "hadeeths": 1924,
+   "categories": 414,
+   "file": "bn.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_bn_20261215.zip",
+   "sizeBytes": 2191269,
+   "unzippedBytes": 13418496,
+   "sha256": "95c4526e34c7efff8969e0d89379d44bec7f471c0992e4ecb86e2200a0c724a1",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/bn/sqlite"
+  },
+  {
+   "lang": "de",
+   "hadeeths": 622,
+   "categories": 277,
+   "file": "de.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_de_20261215.zip",
+   "sizeBytes": 630429,
+   "unzippedBytes": 2560000,
+   "sha256": "d87a08f8ee8215e1720a26caed6a7b28dd3a17dc829e381878349de560b936e8",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/de/sqlite"
+  },
+  {
+   "lang": "en",
+   "hadeeths": 2328,
+   "categories": 452,
+   "file": "en.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_en_20261215.zip",
+   "sizeBytes": 2011447,
+   "unzippedBytes": 8003584,
+   "sha256": "d428fb67eabbce2fd9ad2dbe8f45d55241ba26441aa06d3d716220ca30bb0a2b",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/en/sqlite"
+  },
+  {
+   "lang": "es",
+   "hadeeths": 1956,
+   "categories": 404,
+   "file": "es.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_es_20261215.zip",
+   "sizeBytes": 1650845,
+   "unzippedBytes": 6668288,
+   "sha256": "1f2f004ac1e78fea12661e41ed4611b9f93ae22416a014944febab77830483ba",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/es/sqlite"
+  },
+  {
+   "lang": "fa",
+   "hadeeths": 2275,
+   "categories": 447,
+   "file": "fa.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_fa_20261215.zip",
+   "sizeBytes": 2385897,
+   "unzippedBytes": 11862016,
+   "sha256": "0f77f778d1cf6107d66410a3987b1aeb282c41404ef194a3b8f946c7f8f965c8",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/fa/sqlite"
+  },
+  {
+   "lang": "fr",
+   "hadeeths": 1790,
+   "categories": 418,
+   "file": "fr.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_fr_20261215.zip",
+   "sizeBytes": 1629087,
+   "unzippedBytes": 6492160,
+   "sha256": "baacb1f42e7278173d479dbee63009265f8224bbdc604009621a81f2cda3c39c",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/fr/sqlite"
+  },
+  {
+   "lang": "ha",
+   "hadeeths": 1753,
+   "categories": 414,
+   "file": "ha.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ha_20261215.zip",
+   "sizeBytes": 1258802,
+   "unzippedBytes": 4923392,
+   "sha256": "3173026857a12409d77d763c3fa681a45ae8ed73fe95716cce06b6af3f4598df",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ha/sqlite"
+  },
+  {
+   "lang": "hi",
+   "hadeeths": 2314,
+   "categories": 449,
+   "file": "hi.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_hi_20261215.zip",
+   "sizeBytes": 2116762,
+   "unzippedBytes": 12808192,
+   "sha256": "90b7c637482f275f505b8dba8ebae50e257553b954d5cad343a74669420d9043",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/hi/sqlite"
+  },
+  {
+   "lang": "id",
+   "hadeeths": 2260,
+   "categories": 447,
+   "file": "id.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_id_20261215.zip",
+   "sizeBytes": 1939862,
+   "unzippedBytes": 7831552,
+   "sha256": "572fd656f4359c534a954f2c2c212525b88b5c5ab01fd86d75fed4681d4ca898",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/id/sqlite"
+  },
+  {
+   "lang": "it",
+   "hadeeths": 275,
+   "categories": 197,
+   "file": "it.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_it_20261215.zip",
+   "sizeBytes": 242151,
+   "unzippedBytes": 1007616,
+   "sha256": "4641f2646ee1758558e312cdd4a58bc3eba4db7eabdc242dfecd37a340bb91cb",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/it/sqlite"
+  },
+  {
+   "lang": "ms",
+   "hadeeths": 147,
+   "categories": 133,
+   "file": "ms.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ms_20261215.zip",
+   "sizeBytes": 144711,
+   "unzippedBytes": 614400,
+   "sha256": "2fb8a317e5016077f17be1302d562ce88464fef463d2fe5483becacc627c65a4",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ms/sqlite"
+  },
+  {
+   "lang": "ps",
+   "hadeeths": 795,
+   "categories": 313,
+   "file": "ps.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ps_20261215.zip",
+   "sizeBytes": 968821,
+   "unzippedBytes": 5095424,
+   "sha256": "5d99c57609e34d18ea66ba641c8b0a9944e623d9adf977832857abcbccc5b339",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ps/sqlite"
+  },
+  {
+   "lang": "pt",
+   "hadeeths": 1382,
+   "categories": 395,
+   "file": "pt.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_pt_20261215.zip",
+   "sizeBytes": 1309468,
+   "unzippedBytes": 4931584,
+   "sha256": "578f75554596c787cc19449e9f65d1385c80a3a7e01b9a5c556edf5256d0b87d",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/pt/sqlite"
+  },
+  {
+   "lang": "ru",
+   "hadeeths": 2249,
+   "categories": 446,
+   "file": "ru.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ru_20261215.zip",
+   "sizeBytes": 2578107,
+   "unzippedBytes": 13602816,
+   "sha256": "818f7a7b617c229199e465af921cbd4929fa5476819cffa95c330cd790b0c325",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ru/sqlite"
+  },
+  {
+   "lang": "sw",
+   "hadeeths": 919,
+   "categories": 338,
+   "file": "sw.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_sw_20261215.zip",
+   "sizeBytes": 823054,
+   "unzippedBytes": 3252224,
+   "sha256": "7fba5068edd7f296fdafc01eac981f8aac1555c2165321cde26eaaf310a55bf9",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/sw/sqlite"
+  },
+  {
+   "lang": "tr",
+   "hadeeths": 2150,
+   "categories": 433,
+   "file": "tr.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_tr_20261215.zip",
+   "sizeBytes": 2047467,
+   "unzippedBytes": 7901184,
+   "sha256": "0856f245008a7de589c431803565c8873494f975340906949090e6a6f2f01f77",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/tr/sqlite"
+  },
+  {
+   "lang": "ur",
+   "hadeeths": 2220,
+   "categories": 445,
+   "file": "ur.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_ur_20261215.zip",
+   "sizeBytes": 2246479,
+   "unzippedBytes": 11186176,
+   "sha256": "4163101bb24d191c1e94261fdc46a115a82af11f0cdeb3a85fd3ebe3a10457d9",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/ur/sqlite"
+  },
+  {
+   "lang": "uz",
+   "hadeeths": 420,
+   "categories": 230,
+   "file": "uz.sqlite",
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/hadith/hadeethenc_uz_20261215.zip",
+   "sizeBytes": 456245,
+   "unzippedBytes": 2584576,
+   "sha256": "6535488b55573d5e0331664b8f994bc871b443fd7afcb007ad2f9fa5f131de59",
+   "sourceUrl": "https://hadeethenc.com/en/browse/download/uz/sqlite"
+  }
+ ]
+}
