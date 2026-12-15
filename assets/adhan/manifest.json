@@ -1,0 +1,291 @@
+{
+ "version": "2026.12.15",
+ "voices": [
+  {
+   "id": "fajr_madina",
+   "name": "Madina",
+   "name_bn": "মদিনা",
+   "country": "sa",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_madina.mp3",
+   "sizeBytes": 1604627,
+   "seconds": 100,
+   "sha256": "48eba3efd3e1af35ab08b787d86bc3ab08df9dab2c7407b20184346e6cb15643"
+  },
+  {
+   "id": "fajr_mansour_zahrani",
+   "name": "Mansour Zahrani",
+   "name_bn": "মানসুর জাহরানি",
+   "country": "ae",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_mansour_zahrani.mp3",
+   "sizeBytes": 1019081,
+   "seconds": 64,
+   "sha256": "6914467ce4dd45aa711e2a39309f749a36d4228238aceed97debee32940ada91"
+  },
+  {
+   "id": "fajr_malek_chebae",
+   "name": "Malek Chebae",
+   "name_bn": "মালেক শেবায়ে",
+   "country": "eg",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_malek_chebae.mp3",
+   "sizeBytes": 971183,
+   "seconds": 138,
+   "sha256": "25d23073b3d8e24ffdb8bdd9893e3e7213eb7620755952e67fca54117abf0335"
+  },
+  {
+   "id": "fajr_muzammil",
+   "name": "Muzammil",
+   "name_bn": "মুজাম্মিল",
+   "country": "id",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_muzammil.mp3",
+   "sizeBytes": 1160650,
+   "seconds": 165,
+   "sha256": "f0db9878677b43c4c9cc58613fd530459bc1fdd9ee778f291c6c7308d8fd1764"
+  },
+  {
+   "id": "fajr_salim_bahanan",
+   "name": "Salim Bahanan",
+   "name_bn": "সালিম বাহানান",
+   "country": "id",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_salim_bahanan.mp3",
+   "sizeBytes": 626717,
+   "seconds": 45,
+   "sha256": "9a667efc0c16d000549fd0e8cacec684c68fa8a0ae3d66276db5ce7e320fe9dc"
+  },
+  {
+   "id": "fajr_syam_elmarusy",
+   "name": "Syam Elmarusy",
+   "name_bn": "শ্যাম এলমারুসি",
+   "country": "id",
+   "fajr": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fajr_syam_elmarusy.mp3",
+   "sizeBytes": 723863,
+   "seconds": 52,
+   "sha256": "539f7c33ffbb4628b8e5169b6e6815ff896a0dc7e56c8f540472ac1365ff8fb1"
+  },
+  {
+   "id": "makkah",
+   "name": "Makkah",
+   "name_bn": "মক্কা",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/makkah.mp3",
+   "sizeBytes": 203639,
+   "seconds": 50,
+   "sha256": "3c831164058bcf8353dcb2153c352cab878e0ae6f51821c48cbe1de937394a73"
+  },
+  {
+   "id": "madina",
+   "name": "Madina",
+   "name_bn": "মদিনা",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/madina.mp3",
+   "sizeBytes": 97823,
+   "seconds": 24,
+   "sha256": "73c0cb066174ce0e9320e59b393575c1f174b38f78d3d6f5f6a222dfcf4f0227"
+  },
+  {
+   "id": "madina_1952",
+   "name": "Madina (1952)",
+   "name_bn": "মদিনা (১৯৫২)",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/madina_1952.mp3",
+   "sizeBytes": 767263,
+   "seconds": 48,
+   "sha256": "798d25d2e9c8dc527890eaba6ceb3647659f7ea44e04dfad145ba6a633c6901a"
+  },
+  {
+   "id": "nasser_al_qatami",
+   "name": "Nasser Al Qatami",
+   "name_bn": "নাসের আল কাতামি",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/nasser_al_qatami.mp3",
+   "sizeBytes": 791994,
+   "seconds": 132,
+   "sha256": "d976fba3997e69430577bdb4a10a8a070636633303f48bc1b24206c83b27b2e2"
+  },
+  {
+   "id": "abdelmajid_sarihi",
+   "name": "Abdelmajid Salama Sarihi",
+   "name_bn": "আব্দুল মাজিদ সালামা সারিহি",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/abdelmajid_sarihi.mp3",
+   "sizeBytes": 823754,
+   "seconds": 117,
+   "sha256": "4bfc3a7a2c8cfc3af6910c74588236130c203b67cda32d2ed3d277c1ae710b47"
+  },
+  {
+   "id": "hamad_degheri",
+   "name": "Hamad Degheri",
+   "name_bn": "হামাদ দাগহেরি",
+   "country": "sa",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/hamad_degheri.mp3",
+   "sizeBytes": 615151,
+   "seconds": 88,
+   "sha256": "0a1aef0b1bf326af04f118cec46675dc5a835115f27e56004653631429ea1782"
+  },
+  {
+   "id": "abdul_baset",
+   "name": "Abdul Baset",
+   "name_bn": "আব্দুল বাসেত",
+   "country": "eg",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/abdul_baset.mp3",
+   "sizeBytes": 1148942,
+   "seconds": 72,
+   "sha256": "353c83bafef46f2a68848297fd01e182670c510f71dfe82ed4cffb5c055602cb"
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "name_bn": "মিশর",
+   "country": "eg",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/egypt.mp3",
+   "sizeBytes": 185194,
+   "seconds": 46,
+   "sha256": "f3dfb1b7d614a9989230983addcc7dd411f5caeb4791718821615066427fa542"
+  },
+  {
+   "id": "youssef_maati",
+   "name": "Youssef Maati",
+   "name_bn": "ইউসুফ মাআতি",
+   "country": "eg",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/youssef_maati.mp3",
+   "sizeBytes": 1000122,
+   "seconds": 143,
+   "sha256": "d261dd586ec62e2e2a314dc6ee4705ab535882ff404e583a6a9a504756be9cc8"
+  },
+  {
+   "id": "al_affassi",
+   "name": "Al Affassi",
+   "name_bn": "আল আফাসি",
+   "country": "kw",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/al_affassi.mp3",
+   "sizeBytes": 927603,
+   "seconds": 132,
+   "sha256": "814994980916c8cc85ba8cc1f5a982310d975a17215494bfaf7e9b12c7a12e26"
+  },
+  {
+   "id": "ahmad_alnafes",
+   "name": "Ahmad Alnafes",
+   "name_bn": "আহমাদ আন-নাফিস",
+   "country": "kw",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/ahmad_alnafes.mp3",
+   "sizeBytes": 829563,
+   "seconds": 118,
+   "sha256": "bbb8e81faa7f1ae7524455af6d0c3a1e09be669a45a18f6c5fb8d1a4499bc278"
+  },
+  {
+   "id": "al_aqsa",
+   "name": "Al-Aqsa",
+   "name_bn": "আল-আকসা",
+   "country": "ps",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/al_aqsa.mp3",
+   "sizeBytes": 227281,
+   "seconds": 56,
+   "sha256": "6d0e4caaaaea67b96c4410b7656b451199cdc40366fc25ddfa2cb69a382ae67a"
+  },
+  {
+   "id": "halab",
+   "name": "Halab",
+   "name_bn": "হালাব",
+   "country": "sy",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/halab.mp3",
+   "sizeBytes": 225057,
+   "seconds": 56,
+   "sha256": "12d2c432e9c4b9ef8f314c6a9ba749a27b368dc432865e0f3c5279a2ea8718ac"
+  },
+  {
+   "id": "wadii_al_yamani",
+   "name": "Wadii Hamadi Al Yamani",
+   "name_bn": "ওয়াদি হামাদি আল ইয়ামানি",
+   "country": "ye",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/wadii_al_yamani.mp3",
+   "sizeBytes": 791151,
+   "seconds": 113,
+   "sha256": "3e0b284f13f454e4604431e9bde31ec894f71417d90d28715a3ce3d24a5e5a0b"
+  },
+  {
+   "id": "bosnia",
+   "name": "Bosnia",
+   "name_bn": "বসনিয়া",
+   "country": "ba",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/bosnia.mp3",
+   "sizeBytes": 858837,
+   "seconds": 122,
+   "sha256": "3ddfe55c9e811783b6b779bc9a69463b81805b49525fbdd969924578527b75a0"
+  },
+  {
+   "id": "maghreb",
+   "name": "Maghreb",
+   "name_bn": "মাগরিব",
+   "country": "nafrica",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/maghreb.mp3",
+   "sizeBytes": 435131,
+   "seconds": 62,
+   "sha256": "2583c64c571b33aff681c8a92e1eec82d53af4bab7d6c8bab2bf2e160aa8cdc8"
+  },
+  {
+   "id": "fakhrul_unic",
+   "name": "Fakhrul UNIC",
+   "name_bn": "ফখরুল ইউনিক",
+   "country": "my",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/fakhrul_unic.mp3",
+   "sizeBytes": 420756,
+   "seconds": 82,
+   "sha256": "9ae112f7afeab6729fcdac95c2d1d1f666eb790da3cfb02a719160a5ad10ac57"
+  },
+  {
+   "id": "muzammil",
+   "name": "Muzammil",
+   "name_bn": "মুজাম্মিল",
+   "country": "id",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/muzammil.mp3",
+   "sizeBytes": 988570,
+   "seconds": 141,
+   "sha256": "884ce4d072f1ff20be7cd71c85b73c6a4651a990362c6ddc192d91caa8e57225"
+  },
+  {
+   "id": "salim_bahanan",
+   "name": "Salim Bahanan",
+   "name_bn": "সালিম বাহানান",
+   "country": "id",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/salim_bahanan.mp3",
+   "sizeBytes": 473366,
+   "seconds": 34,
+   "sha256": "6a9c4e4d8b523030ebe772cc6eaa59592c448ea091332cce9aab86df94c1b124"
+  },
+  {
+   "id": "syam_elmarusy",
+   "name": "Syam Elmarusy",
+   "name_bn": "শ্যাম এলমারুসি",
+   "country": "id",
+   "fajr": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan/syam_elmarusy.mp3",
+   "sizeBytes": 642622,
+   "seconds": 107,
+   "sha256": "22de2525b5f6f2a10fc4e40d6eb44f7958d469ccd0dc801f06a2fcc2221c2013"
+  }
+ ]
+}
