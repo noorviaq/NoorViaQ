@@ -1,5 +1,5 @@
 {
- "version": "2026.12.15",
+ "version": "2026.12.16",
  "themes": [
   {
    "id": "photo_white_domes",
@@ -437,6 +437,45 @@
    "thumb": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan_themes/video_kaaba_crowd_thumb_v1.webp",
    "sizeBytes": 1729093,
    "sha256": "2ad53a6411cfdff9d68ae5b6b1df21e78063655fab511b83a8a93ac25e58dd6c"
+  }
+ ],
+ "bundles": [
+  {
+   "id": "free",
+   "premium": false,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan_themes/bundle_free_1d5ce4ca.zip",
+   "sizeBytes": 5274687,
+   "sha256": "05bc46691baa604a077236dab048a644508e145c6f2f78fc9277822a70dd85ab",
+   "files": [
+    "photo_white_domes_v1.webp",
+    "photo_prayer_hall_v1.webp",
+    "photo_kaaba_v1.webp",
+    "video_desert_sunset_v1.mp4",
+    "video_dua_v1.mp4",
+    "video_prayer_mat_v1.mp4",
+    "video_quran_table_v1.mp4",
+    "video_ocean_v1.mp4",
+    "video_harbor_v1.mp4"
+   ]
+  },
+  {
+   "id": "premium",
+   "premium": true,
+   "url": "https://raw.githubusercontent.com/noorviaq/NoorViaQ/main/assets/adhan_themes/bundle_premium_48315945.zip",
+   "sizeBytes": 13324054,
+   "sha256": "ba6cc483a329912915a2ac12e40ebefdcd8345384eb43f25502ff7c2db8d9cf8",
+   "files": [
+    "photo_golden_arches_v1.webp",
+    "photo_sunset_domes_v1.webp",
+    "photo_haram_v1.webp",
+    "video_sunset_mosque_v1.mp4",
+    "video_allah_mountain_v1.mp4",
+    "video_moon_mosque_v1.mp4",
+    "video_kaaba_arch_v1.mp4",
+    "video_golden_quran_v1.mp4",
+    "video_sea_calligraphy_v1.mp4",
+    "video_kaaba_crowd_v1.mp4"
+   ]
   }
  ]
 }
